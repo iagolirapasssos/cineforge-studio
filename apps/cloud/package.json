@@ -19,7 +19,7 @@
 	"dependencies": {
 		"@openreel/collab": "workspace:*",
 		"@openreel/fxpkg": "workspace:*",
-		"hono": "^4.11.4",
+		"hono": "^4.13.16",
 		"jose": "^6.2.3",
 		"zod": "^4.4.3"
 	}
