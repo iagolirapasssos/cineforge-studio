@@ -51,8 +51,15 @@ O workflow `.github/workflows/pages.yml` compila o editor a cada push na `main`.
 
 As funções de IA (opcionais) chamam a OpenAI, a Anthropic ou a ElevenLabs direto do navegador com a chave que cada pessoa informa no editor.
 
-## Créditos e licença
+## Licença
 
-Baseado no [OpenReel Video](https://github.com/Augani/openreel-video), de Augustus Otu e colaboradores, sob licença MIT. O aviso de licença original está em [LICENSE](LICENSE) e é publicado junto com o site em `LICENSE-OpenReel.txt`.
+O CineForge Studio tem **licença dupla**:
+
+- **[PolyForm Noncommercial 1.0.0](LICENSE)** (grátis): uso pessoal, estudo, pesquisa, hobby e uso por escolas, universidades, ONGs e órgãos públicos, inclusive com modificações.
+- **[Licença comercial](COMMERCIAL-LICENSE.md)** (paga): necessária para qualquer uso por empresas ou com fins lucrativos, como vender, hospedar como serviço pago, incluir em outro produto ou usar dentro de uma empresa.
+
+## Créditos
+
+Baseado no [OpenReel Video](https://github.com/Augani/openreel-video), de Augustus Otu e colaboradores. O código original do OpenReel continua sob a licença MIT, cujo aviso está em [LICENSE-OpenReel](LICENSE-OpenReel) e é publicado junto com o site em `LICENSE-OpenReel.txt`. As licenças acima valem para o que o CineForge Studio acrescenta.
 
 O README original do OpenReel está em [docs/openreel/README-openreel.md](docs/openreel/README-openreel.md).

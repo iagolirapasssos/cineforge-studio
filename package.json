@@ -1,5 +1,5 @@
 {
-  "name": "openreel",
+  "name": "cineforge-studio",
   "version": "2.0.2",
   "private": true,
   "description": "Professional video, audio, and photo editing in your browser",
@@ -39,14 +39,14 @@
     "color-grading",
     "export"
   ],
-  "author": "Augustus Otu and Contributors",
-  "license": "MIT",
+  "author": "Francisco Iago Lira Passos (based on OpenReel Video by Augustus Otu and Contributors)",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Augani/openreel-video.git"
+    "url": "https://github.com/iagolirapasssos/cineforge-studio.git"
   },
   "bugs": {
-    "url": "https://github.com/Augani/openreel-video/issues"
+    "url": "https://github.com/iagolirapasssos/cineforge-studio/issues"
   },
   "homepage": "https://open-reel.niiyeboah1996.workers.dev/",
   "engines": {
